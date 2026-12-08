@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/(.*)", "destination": "https://radar-ofertas.marcoscallegarjr2.workers.dev/$1" }
+  ]
+}
